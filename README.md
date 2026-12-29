@@ -14,6 +14,8 @@ An electrical circuit simulator in the style of **SPICE**, written from scratch 
 
 ## Usage
 
+**Download:** [latest release](https://github.com/glime32/circuit-spice/releases/latest), ready to use.
+
 ```sh
 python3 circuit.py exemples/rc.cir                 # curves in the terminal
 python3 circuit.py exemples/rlc.cir --svg images   # + SVG charts

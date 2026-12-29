@@ -14,6 +14,8 @@ Un simulateur de circuits électriques façon **SPICE**, écrit de zéro en Pyth
 
 ## Utilisation
 
+**Télécharger :** [dernière version](https://github.com/glime32/circuit-spice/releases/latest), prêt à servir.
+
 ```sh
 python3 circuit.py exemples/rc.cir                 # courbes dans le terminal
 python3 circuit.py exemples/rlc.cir --svg images   # + graphiques SVG
