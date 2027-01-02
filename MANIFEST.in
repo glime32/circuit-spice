@@ -1,0 +1,2 @@
+include tests.py README.fr.md
+recursive-include exemples *.cir

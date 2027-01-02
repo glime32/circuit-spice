@@ -1,0 +1,22 @@
+# Template file for 'circuit-spice'
+pkgname=circuit-spice
+version=1.1.0
+revision=1
+depends="python3"
+checkdepends="python3"
+short_desc="Small SPICE-like circuit simulator in pure Python"
+maintainer="glime32 <205535516+glime32@users.noreply.github.com>"
+license="MIT"
+homepage="https://github.com/glime32/circuit-spice"
+distfiles="${homepage}/releases/download/v${version}/circuit-spice-${version}.tar.gz"
+checksum=@SHA256@
+
+do_check() {
+	python3 tests.py
+}
+
+do_install() {
+	vbin circuit.py circuit-spice
+	vinstall exemples/rc.cir 644 usr/share/circuit-spice/exemples
+	vlicense LICENSE
+}

@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.9.0.schema.json
+PackageIdentifier: glime32.circuit-spice
+PackageVersion: 1.1.0
+PackageLocale: en-US
+Publisher: glime32
+PackageName: circuit-spice
+PackageUrl: https://github.com/glime32/circuit-spice
+License: MIT
+ShortDescription: Small SPICE-like circuit simulator.
+ManifestType: defaultLocale
+ManifestVersion: 1.9.0

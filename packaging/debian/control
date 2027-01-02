@@ -1,0 +1,14 @@
+Source: circuit-spice
+Section: science
+Priority: optional
+Maintainer: glime32 <205535516+glime32@users.noreply.github.com>
+Build-Depends: debhelper-compat (= 13), python3
+Standards-Version: 4.6.2
+Homepage: https://github.com/glime32/circuit-spice
+
+Package: circuit-spice
+Architecture: all
+Depends: python3, ${misc:Depends}
+Description: Small SPICE-like circuit simulator in pure Python
+ Simulates electrical circuits described in a netlist file: operating point,
+ DC sweep, transient and AC analyses, with terminal and SVG plots.

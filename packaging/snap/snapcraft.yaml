@@ -1,0 +1,22 @@
+name: circuit-spice
+version: "1.1.0"
+summary: Small SPICE-like circuit simulator
+description: |
+  Simulates electrical circuits described in a netlist file: operating point,
+  DC sweep, transient and AC analyses, with terminal and SVG plots.
+license: MIT
+website: https://github.com/glime32/circuit-spice
+base: core24
+grade: stable
+confinement: strict
+
+apps:
+  circuit-spice:
+    command: bin/circuit-spice
+    plugs: [home, removable-media]
+
+parts:
+  circuit-spice:
+    plugin: python
+    source: https://github.com/glime32/circuit-spice.git
+    source-tag: v1.1.0

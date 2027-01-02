@@ -1,0 +1,24 @@
+# Maintainer: glime32 <205535516+glime32@users.noreply.github.com>
+pkgname=circuit-spice
+pkgver=1.1.0
+pkgrel=0
+pkgdesc="Small SPICE-like circuit simulator in pure Python"
+url="https://github.com/glime32/circuit-spice"
+arch="noarch"
+license="MIT"
+depends="python3"
+source="$url/releases/download/v$pkgver/$pkgname-$pkgver.tar.gz"
+
+check() {
+	python3 tests.py
+}
+
+package() {
+	install -Dm755 circuit.py "$pkgdir"/usr/bin/circuit-spice
+	install -Dm644 -t "$pkgdir"/usr/share/$pkgname/exemples exemples/*.cir
+	install -Dm644 -t "$pkgdir"/usr/share/licenses/$pkgname LICENSE
+}
+
+sha512sums="
+@SHA512@  circuit-spice-1.1.0.tar.gz
+"

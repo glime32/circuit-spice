@@ -22,6 +22,8 @@ python3 circuit.py exemples/rlc.cir --svg images   # + graphiques SVG
 python3 tests.py                                   # 13 comparaisons avec la théorie
 ```
 
+En commande, sous Linux ou Windows : `pipx install git+https://github.com/glime32/circuit-spice`, puis `circuit-spice netlist.cir`. Sous Windows sans Python, prendre le `windows-x86_64.zip` de la dernière version et lancer `circuit-spice.exe exemples\rc.cir`.
+
 Une netlist ressemble à ça :
 
 ```

@@ -1,0 +1,23 @@
+# Maintainer: glime32 <205535516+glime32@users.noreply.github.com>
+pkgname=circuit-spice
+pkgver=1.1.0
+pkgrel=1
+pkgdesc="A small SPICE-like circuit simulator in pure Python: diodes, transients, Bode plots"
+arch=(any)
+url="https://github.com/glime32/circuit-spice"
+license=(MIT)
+depends=(python)
+source=("$url/releases/download/v$pkgver/$pkgname-$pkgver.tar.gz")
+sha256sums=('@SHA256@')
+
+check() {
+  cd "$pkgname-$pkgver"
+  python3 tests.py
+}
+
+package() {
+  cd "$pkgname-$pkgver"
+  install -Dm755 circuit.py "$pkgdir/usr/bin/circuit-spice"
+  install -Dm644 -t "$pkgdir/usr/share/$pkgname/exemples" exemples/*.cir
+  install -Dm644 -t "$pkgdir/usr/share/licenses/$pkgname" LICENSE
+}

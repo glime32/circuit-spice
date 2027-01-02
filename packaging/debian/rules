@@ -1,0 +1,12 @@
+#!/usr/bin/make -f
+%:
+	dh $@
+
+override_dh_auto_build:
+
+override_dh_auto_test:
+	python3 tests.py
+
+override_dh_auto_install:
+	install -Dm755 circuit.py debian/circuit-spice/usr/bin/circuit-spice
+	install -Dm644 -t debian/circuit-spice/usr/share/circuit-spice/exemples exemples/*.cir

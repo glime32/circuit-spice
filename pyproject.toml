@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "circuit-spice"
+version = "1.1.0"
+description = "A small SPICE-like circuit simulator in pure Python: diodes, transients and Bode plots."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+authors = [{ name = "glime32" }]
+keywords = ["spice", "circuit", "simulator", "electronics", "mna"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: Education",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Electronic Design Automation (EDA)",
+]
+
+[project.urls]
+Homepage = "https://github.com/glime32/circuit-spice"
+
+[project.scripts]
+circuit-spice = "circuit:main"
+
+[tool.setuptools]
+py-modules = ["circuit"]

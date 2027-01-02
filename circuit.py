@@ -18,6 +18,8 @@ import os
 import re
 import sys
 
+__version__ = "1.1.0"
+
 VT = 0.025852  # tension thermique kT/q à 27 °C
 
 
@@ -600,7 +602,8 @@ def trace_svg(r, chemin, largeur=720, hauteur=360):
 # ======================================================================= main
 
 def simule(chemin, dossier_svg=None, texte=True):
-    ckt = Circuit(open(chemin, encoding="utf-8").read(), chemin)
+    with open(chemin, encoding="utf-8-sig") as f:
+        ckt = Circuit(f.read(), chemin)
     if ckt.titre:
         print(f"── {ckt.titre} ──")
     print(f"{len(ckt.composants)} composants, {ckt.n_noeuds} nœuds, système {ckt.taille}×{ckt.taille}")
@@ -623,10 +626,18 @@ def simule(chemin, dossier_svg=None, texte=True):
 
 
 def main():
+    # sous Windows, une sortie redirigée est en cp1252, qui n'a ni ─ ni ●
+    if sys.platform == "win32":
+        sys.stdout.reconfigure(encoding="utf-8")
     args = sys.argv[1:]
     if not args or args[0] in ("-h", "--aide"):
         print(__doc__)
-        print("usage : python3 circuit.py netlist.cir [--svg dossier] [--sans-texte]")
+        prog = os.path.splitext(os.path.basename(sys.argv[0]))[0]
+        prog = "python3 circuit.py" if prog == "circuit" else prog
+        print(f"usage : {prog} netlist.cir [--svg dossier] [--sans-texte] [--version]")
+        return
+    if args[0] == "--version":
+        print(f"circuit-spice {__version__}")
         return
     svg = args[args.index("--svg") + 1] if "--svg" in args else None
     fichiers = [a for i, a in enumerate(args) if not a.startswith("--") and (i == 0 or args[i - 1] != "--svg")]

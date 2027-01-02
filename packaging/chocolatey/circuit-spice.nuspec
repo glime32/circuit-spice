@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>circuit-spice</id>
+    <version>1.1.0</version>
+    <title>circuit-spice</title>
+    <authors>glime32</authors>
+    <owners>glime32</owners>
+    <projectUrl>https://github.com/glime32/circuit-spice</projectUrl>
+    <licenseUrl>https://github.com/glime32/circuit-spice/blob/main/LICENSE</licenseUrl>
+    <packageSourceUrl>https://github.com/glime32/circuit-spice/tree/main/packaging/chocolatey</packageSourceUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <tags>electronics simulator spice cli</tags>
+    <summary>Small SPICE-like circuit simulator</summary>
+    <description>Simulates electrical circuits described in a netlist file: operating point, DC sweep, transient and AC analyses, with terminal and SVG plots.</description>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>
