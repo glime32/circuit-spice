@@ -8,7 +8,7 @@ url="https://github.com/glime32/circuit-spice"
 license=(MIT)
 depends=(python)
 source=("$url/releases/download/v$pkgver/$pkgname-$pkgver.tar.gz")
-sha256sums=('@SHA256@')
+sha256sums=('d58a1ef586bc949bf009024f3a01c4210df77da5a51b8ccd62a634f93f6d36f5')
 
 check() {
   cd "$pkgname-$pkgver"

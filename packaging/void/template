@@ -9,7 +9,7 @@ maintainer="glime32 <205535516+glime32@users.noreply.github.com>"
 license="MIT"
 homepage="https://github.com/glime32/circuit-spice"
 distfiles="${homepage}/releases/download/v${version}/circuit-spice-${version}.tar.gz"
-checksum=@SHA256@
+checksum=d58a1ef586bc949bf009024f3a01c4210df77da5a51b8ccd62a634f93f6d36f5
 
 do_check() {
 	python3 tests.py

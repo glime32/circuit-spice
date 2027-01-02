@@ -2,7 +2,7 @@ class CircuitSpice < Formula
   desc "Small SPICE-like circuit simulator in pure Python"
   homepage "https://github.com/glime32/circuit-spice"
   url "https://github.com/glime32/circuit-spice/releases/download/v1.1.0/circuit-spice-1.1.0.tar.gz"
-  sha256 "@SHA256@"
+  sha256 "d58a1ef586bc949bf009024f3a01c4210df77da5a51b8ccd62a634f93f6d36f5"
   license "MIT"
 
   depends_on "python@3.13"

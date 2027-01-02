@@ -6,7 +6,7 @@ stdenvNoCC.mkDerivation rec {
 
   src = fetchurl {
     url = "https://github.com/glime32/circuit-spice/releases/download/v${version}/circuit-spice-${version}.tar.gz";
-    sha256 = "@SHA256@";
+    sha256 = "d58a1ef586bc949bf009024f3a01c4210df77da5a51b8ccd62a634f93f6d36f5";
   };
 
   buildInputs = [ python3 ];

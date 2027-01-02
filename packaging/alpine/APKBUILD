@@ -20,5 +20,5 @@ package() {
 }
 
 sha512sums="
-@SHA512@  circuit-spice-1.1.0.tar.gz
+ab28d6e99c6944720d3ea4c455209c00ddc17f6794aba5ec27829c1a974fed2745c9518e12b989f191125f13122393ddbb8acdf79cd5f7e2843ec4291ab57268  circuit-spice-1.1.0.tar.gz
 "
